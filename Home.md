@@ -64,8 +64,24 @@
 03 : 37
 - JUnit 5 테스트 반복하기 1부
 06 : 53
+  - @RepeatedTest
+  - @ParameterizedTest 
 - JUnit 5 테스트 반복하기 2부
 11 : 42
+  - 인자 값들의 소스
+    - @ValueSource
+    - @NullSource, @EmptySource, @NullAndEmptySource
+    - @EnumSource
+    - @MethodSource
+    - @CsvSource
+    - @CvsFileSource
+    - @ArgumentSource
+  - 인자 값 타입 변환
+    - 암묵적인 타입 변환
+      - https://junit.org/junit5/docs/current/user-guide/#writing-tests-parameterized-tests-argument-conversion-implicit
+    - 명시적인 타입 변환
+      - SimpleArgumentCoverter 상속 받은 구현체 제공
+      - @ConverterWith
 - JUnit 5 테스트 인스턴스
 06 : 36
 - JUnit 5 테스트 순서
