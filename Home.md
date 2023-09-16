@@ -5,7 +5,7 @@
 
 ## 섹션 0. 1부 JUnit 5
 16강 ∙ 2시간 13분
-[강의 자료](https://www.inflearn.com/course/the-java-application-test/unit/28700)
+- [강의 자료](https://www.inflearn.com/course/the-java-application-test/unit/28700)
 - JUnit 5 소개
 05 : 32
 - JUnit 5 시작하기
