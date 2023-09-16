@@ -55,6 +55,8 @@
         </profile>
     </profiles>
 ```
+    - gradle로 테스트 할 때
+      -  https://javabydeveloper.com/run-tag-specific-junit-5-tests-from-gradle-command/
 07 : 13
 - JUnit 5 커스텀 태그
 03 : 37
