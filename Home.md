@@ -75,38 +75,35 @@
 3강 ∙ 33분
 - JMeter 소개
 10 : 35
-JMeter 설치
+- JMeter 설치
 01 : 31
-JMeter 사용하기
+- JMeter 사용하기
 20 : 57
 
 ## 섹션 4. 운영 이슈 테스트
-4
-강 ∙ 27분
-Chaos Monkey 소개
+4강 ∙ 27분
+- Chaos Monkey 소개
 06 : 00
-CM4SB 설치
+- CM4SB 설치
 03 : 35
-CM4SB 응답 지연
+- CM4SB 응답 지연
 11 : 17
-CM4SB 에러 발생
+- CM4SB 에러 발생
 06 : 10
 
 ## 섹션 5. 아키텍처 테스트
-5
-강 ∙ 39분
-ArchUnit 소개
+5강 ∙ 39분
+- ArchUnit 소개
 05 : 26
-ArchUnit 설치
+- ArchUnit 설치
 03 : 02
-ArchUnit 패키지 의존성 확인하기
+- ArchUnit 패키지 의존성 확인하기
 15 : 46
-ArchUnit JUnit 5 연동
+- ArchUnit JUnit 5 연동
 04 : 50
-ArchUnit 클래스 의존성 확인하기
+- ArchUnit 클래스 의존성 확인하기
 10 : 01
 
 ## 섹션 6. 정리
-1
-강 ∙ 4분
-[마무리](https://www.inflearn.com/course/the-java-application-test/unit/28696)
+1강 ∙ 4분
+- [마무리](https://www.inflearn.com/course/the-java-application-test/unit/28696)
