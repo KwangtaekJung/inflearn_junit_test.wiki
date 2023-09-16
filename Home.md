@@ -18,6 +18,43 @@
 - JUnit 5 조건에 따라 테스트 실행하기
 09 : 50
 - JUnit 5 태깅과 필터링
+  - @Tag를 통해 테스트 그룹을 만들고 원하는 테스트 그룹만 테스트를 실행할 수 있다.
+    - JUnit으로 테스트 할 때
+      - IntelliJ에서 Run/Configuration의 Test Kind 설정 옵션에서 원하는 tag expression을 설정하면 된다.
+    - Maven으로 테스트 할 때
+      - pom.xml에서 테스트 그룹에 따른 profile 을 설정하고 그 안에서 실행할 tag를 지정한다.
+      - `./mvnw test` => default로 설정된 profile에서 설정한 tag를 실행한다.
+      - `./mvnw test -P ci` => ci profile에서 설정한 tag를 실행한다.
+```
+<profiles>
+        <profile>
+            <id>default</id>
+            <activation>
+                <activeByDefault>true</activeByDefault>
+            </activation>
+            <build>
+                <plugins>
+                    <plugin>
+                        <artifactId>maven-surefire-plugin</artifactId>
+                        <configuration>
+                            <groups>fast</groups>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+        <profile>
+            <id>ci</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <artifactId>maven-surefire-plugin</artifactId>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+```
 07 : 13
 - JUnit 5 커스텀 태그
 03 : 37
