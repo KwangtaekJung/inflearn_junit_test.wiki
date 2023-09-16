@@ -25,7 +25,7 @@
       - pom.xml에서 테스트 그룹에 따른 profile 을 설정하고 그 안에서 실행할 tag를 지정한다.
       - `./mvnw test` => default로 설정된 profile에서 설정한 tag를 실행한다.
       - `./mvnw test -P ci` => ci profile에서 설정한 tag를 실행한다.
-```
+      ```
 <profiles>
         <profile>
             <id>default</id>
@@ -54,7 +54,7 @@
             </build>
         </profile>
     </profiles>
-```
+      ```
 07 : 13
 - JUnit 5 커스텀 태그
 03 : 37
