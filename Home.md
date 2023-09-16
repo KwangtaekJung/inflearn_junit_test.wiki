@@ -66,8 +66,7 @@
 06 : 53
   - @RepeatedTest
   - @ParameterizedTest 
-- JUnit 5 테스트 반복하기 2부
-11 : 42
+- JUnit 5 테스트 반복하기 2부 11 : 42
   - 인자 값들의 소스
     - @ValueSource
     - @NullSource, @EmptySource, @NullAndEmptySource
@@ -82,8 +81,7 @@
     - 명시적인 타입 변환
       - SimpleArgumentCoverter 상속 받은 구현체 제공
       - @ConverterWith
-- JUnit 5 테스트 인스턴스
-06 : 36
+- JUnit 5 테스트 인스턴스 06 : 36
 - JUnit 5 테스트 순서
 07 : 08
 - JUnit 5 junit-platform.properties
