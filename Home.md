@@ -37,10 +37,11 @@ JUnit 5 마이그레이션
 10 : 52
 JUnit 5 연습 문제
 06 : 32
-섹션 1. Mockito
+
+## 섹션 1. Mockito
 8
 강 ∙ 1시간 4분
-## Mockito 소개
+Mockito 소개
 10 : 18
 Mockito 시작하기
 02 : 49
