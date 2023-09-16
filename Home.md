@@ -1,5 +1,5 @@
-# **[Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)**  
-# 더 자바, 애플리케이션을 테스트하는 다양한 방법
+# [Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)
+- 더 자바, 애플리케이션을 테스트하는 다양한 방법
 - https://github.com/keesun/inflearn-the-java-test
 
 
