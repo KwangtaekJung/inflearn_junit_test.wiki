@@ -87,6 +87,12 @@
   - DisplayName 기반으로 순서를 정할 수도 있다.
 - JUnit 5 junit-platform.properties 
 - JUnit 5 확장 모델 
+  - Extention Model 등록 방법
+    - 선언적인 등록 => @ExtendWith
+    - 프로그래밍 등록 => @RegisterExtension
+    - 자동 등록 방법 => ServiceLoader 이용 (먼저, junit-platform.properties에서 해당 설정을 true로 선언해야 한다.)
+  - Extension Model 만드는 방법
+    - https://junit.org/junit5/docs/current/user-guide/#extensions
 - JUnit 5 마이그레이션 
 - JUnit 5 연습 문제 
 
