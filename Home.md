@@ -83,6 +83,8 @@
         - ArgumentsProvider를 구현한 클래스 안에서 Arguments를 생성한다.
 - JUnit 5 테스트 인스턴스 
 - JUnit 5 테스트 순서 
+  - 일반적인 단위 테스트에서는 순서에 상관없이 성공해야 하지만, 시나리오 기반의 테스트를 하고자 한다면 순서를 부여할 수 있어야 한다.
+  - DisplayName 기반으로 순서를 정할 수도 있다.
 - JUnit 5 junit-platform.properties 
 - JUnit 5 확장 모델 
 - JUnit 5 마이그레이션 
