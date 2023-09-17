@@ -111,8 +111,13 @@
       - doThrow().when().XXX();
     - 동일한 매개 변수로 여러 번 호출될 때 각기 다르게 행동하도록 조작할 수도 있다.
 - Mock 객체 Stubbing 연습 문제 
-- Mock 객체 확인 
+- Mock 객체 확인
+  - 호출 횟수: Verify
+  - 호출 순서 확인: InOrder.verify
+  - 특정 시점 이후 호출이 없는지 확인: VerifyNoMoreInterations
 - BDD 스타일 Mockito API 
+  - when -> given
+  - verify -> then
 - Mockito 연습 문제 
 
 ## 섹션 2. 도커와 테스트
