@@ -102,6 +102,14 @@
 - Mockito 시작하기 
 - Mock 객체 만들기 
 - Mock 객체 Stubbing 
+  - 단순 Mock 처리한 경우
+  - Mock 객체를 Stubbing
+    - return 값이 있는 경우: 특정 매개변수를 받은 경우 값을 리턴하거나 예외를 던질 수 있다.
+      - when().thenReturn();
+      - when().thenThrow();
+    - void return인 메소드: 특정 매개 변수를 받거나 호출된 경우 예외를 던질 수 있다.
+      - doThrow().when().XXX();
+    - 동일한 매개 변수로 여러 번 호출될 때 각기 다르게 행동하도록 조작할 수도 있다.
 - Mock 객체 Stubbing 연습 문제 
 - Mock 객체 확인 
 - BDD 스타일 Mockito API 
