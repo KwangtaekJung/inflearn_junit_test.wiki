@@ -123,7 +123,8 @@
 6강 ∙ 54분
 - Testcontainers 소개
 - Testcontainers 설치 
-- Testcontainers 기능 살펴보기 
+- Testcontainers 기능 살펴보기
+  - https://java.testcontainers.org/modules/elasticsearch/
 - 컨테이너 정보를 스프링 테스트에서 참조하기 
 - Testcontainers 도커 Compose 사용하기 1부
 - Testcontainers 도커 Compose 사용하기 2부 
