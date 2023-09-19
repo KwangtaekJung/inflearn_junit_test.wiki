@@ -128,6 +128,8 @@
 - 컨테이너 정보를 스프링 테스트에서 참조하기 
 - Testcontainers 도커 Compose 사용하기 1부
   - https://java.testcontainers.org/modules/docker_compose/
+  - 참고
+    - ommand line에서 docker-compose 사용하기: `docker-compose up -d`
 - Testcontainers 도커 Compose 사용하기 2부 
 
 ## 섹션 3. 성능 테스트
