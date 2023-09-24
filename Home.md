@@ -141,6 +141,7 @@
 ## 섹션 4. 운영 이슈 테스트
 4강 ∙ 27분
 - Chaos Monkey 소개 
+  - https://codecentric.github.io/chaos-monkey-spring-boot/
 - CM4SB 설치 
 - CM4SB 응답 지연 
 - CM4SB 에러 발생 
@@ -148,6 +149,7 @@
 ## 섹션 5. 아키텍처 테스트
 5강 ∙ 39분
 - ArchUnit 소개 
+  - https://www.archunit.org/userguide/html/000_Index.html#_junit_5
 - ArchUnit 설치 
 - ArchUnit 패키지 의존성 확인하기 
 - ArchUnit JUnit 5 연동 
